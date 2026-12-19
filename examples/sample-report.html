@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cash-flow plan: Demo — new seller, 21-day hold</title>
+<style>
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#f4f6fb;color:#16233c}
+main{max-width:920px;margin:0 auto;padding:28px 18px 48px}
+h1{color:#0b1e3a;margin-bottom:4px} .sub{color:#5a6b8c;margin-top:0}
+.card{background:#fff;border-radius:12px;padding:18px 20px;margin:16px 0;
+box-shadow:0 1px 4px rgba(11,30,58,.10);overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid #e4e9f4}
+td{text-align:right;font-variant-numeric:tabular-nums}
+.summary th{font-weight:600} .neg{color:#c0392b;font-weight:700}
+li.critical{color:#c0392b} li.warning{color:#9a6a00}
+footer{color:#5a6b8c;font-size:13px}
+</style></head><body><main>
+<h1>eBay Dropshipping Cash Flow Planner</h1>
+<p class="sub">Demo — new seller, 21-day hold · 90-day simulation</p>
+<div class="card"><svg viewBox="0 0 860 280" role="img" aria-label="Daily cash balance chart" style="width:100%;height:auto;background:#0b1e3a;border-radius:10px"><line x1="36" y1="79.2" x2="824" y2="79.2" stroke="#e05252" stroke-dasharray="5 4"/><text x="36" y="73.2" fill="#ffb3b3" font-size="12">$0 line</text><polyline fill="none" stroke="#ffc400" stroke-width="2.5" points="36.0,36.0 44.9,45.0 53.7,54.0 62.6,63.3 71.4,72.6 80.3,82.0 89.1,91.6 98.0,101.4 106.8,111.2 115.7,121.2 124.5,131.3 133.4,141.6 142.2,152.0 151.1,162.6 160.0,173.7 168.8,185.0 177.7,196.5 186.5,208.1 195.4,219.9 204.2,231.9 213.1,244.0 221.9,242.9 230.8,241.8 239.6,240.7 248.5,239.5 257.3,238.4 266.2,237.2 275.1,236.0 283.9,234.8 292.8,236.7 301.6,235.5 310.5,234.2 319.3,233.0 328.2,231.7 337.0,230.4 345.9,229.0 354.7,227.7 363.6,226.3 372.4,225.0 381.3,223.6 390.2,222.2 399.0,220.7 407.9,219.3 416.7,217.8 425.6,216.3 434.4,214.8 443.3,213.2 452.1,211.7 461.0,210.1 469.8,208.5 478.7,206.9 487.6,205.2 496.4,203.6 505.3,201.9 514.1,200.2 523.0,198.4 531.8,196.7 540.7,194.9 549.5,193.1 558.4,194.4 567.2,192.5 576.1,190.6 584.9,188.7 593.8,186.8 602.7,184.8 611.5,182.8 620.4,180.8 629.2,178.7 638.1,176.7 646.9,174.6 655.8,172.4 664.6,170.3 673.5,168.1 682.3,165.9 691.2,163.6 700.0,161.3 708.9,159.0 717.8,156.7 726.6,154.3 735.5,151.9 744.3,149.5 753.2,147.0 762.0,144.5 770.9,141.9 779.7,139.3 788.6,136.7 797.4,134.1 806.3,131.4 815.1,128.7 824.0,129.0"/><circle cx="213.1" cy="244.0" r="5" fill="#e05252"/><text x="213.1" y="232.0" fill="#ffffff" font-size="12" text-anchor="middle">lowest -$1,585.17 · day 21</text><text x="36" y="270" fill="#bcd2f5" font-size="12">day 1</text><text x="824" y="270" fill="#bcd2f5" font-size="12" text-anchor="end">day 90</text></svg></div>
+<div class="card"><h2>Summary</h2>
+<table class="summary"><tr><th>Starting cash</th><td>$500.00</td></tr>
+<tr><th>Orders/day (start)</th><td>5, growing 10%/weekly</td></tr>
+<tr><th>Sale price + shipping</th><td>$29.99</td></tr>
+<tr><th>Supplier cost / order</th><td>$17.00</td></tr>
+<tr><th>Fees / order</th><td>$4.27</td></tr>
+<tr><th>Profit / order</th><td>$7.82</td></tr>
+<tr><th>Payout delay</th><td>21 days</td></tr>
+<tr><th>Supplier paid after</th><td>0 days</td></tr>
+<tr><th>First payout</th><td>day 22</td></tr>
+<tr><th>Lowest balance</th><td>-$1,585.17 (day 21)</td></tr>
+<tr><th>Required starting capital</th><td>$2,085.17</td></tr>
+<tr><th>Extra cash needed</th><td>$1,585.17</td></tr>
+<tr><th>Peak cash tied up</th><td>$5,251.22 (day 90)</td></tr>
+<tr><th>Total orders</th><td>877.38</td></tr>
+<tr><th>Accrual profit</th><td>$6,771.16</td></tr>
+<tr><th>Cash change</th><td>-$979.64</td></tr>
+<tr><th>Ending balance</th><td>-$479.64</td></tr>
+<tr><th>ROI on peak cash</th><td>324.73%</td></tr></table></div>
+<div class="card"><h2>Alerts</h2><ul><li class="critical"><strong>critical</strong>: Cash goes negative on day 6 (lowest -$1,585.17 on day 21). You need $2,085.17 starting capital to stay above $0 for 90 days.</li>
+<li class="warning"><strong>warning</strong>: Balance dips below your $100.00 safety reserve on day 5 ($63.18).</li>
+<li class="warning"><strong>warning</strong>: Profitable but broke: $6,771.16 accrual profit over 90 days, yet cash still goes negative — the payout delay, not the margin, is the problem.</li>
+<li class="info"><strong>info</strong>: Hold a refund reserve of about $453.60 (30 days of expected refunds at the day-90 order rate).</li>
+<li class="info"><strong>info</strong>: First payout lands on day 22; until then every supplier payment comes out of your own pocket.</li></ul></div>
+<div class="card"><h2>Daily ledger</h2><table>
+<tr><th>Day</th><th>Orders</th><th>Supplier out</th><th>Payouts in</th>
+<th>Refunds</th><th>Fixed</th><th>Interest</th><th>Balance</th>
+<th>Tied up</th></tr>
+<tr><td>1</td><td>5.00</td><td>$85.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="">$415.00</td><td>$85.00</td></tr>
+<tr><td>2</td><td>5.07</td><td>$86.17</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="">$328.83</td><td>$171.17</td></tr>
+<tr><td>3</td><td>5.14</td><td>$87.35</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="">$241.48</td><td>$258.52</td></tr>
+<tr><td>4</td><td>5.21</td><td>$88.54</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="">$152.94</td><td>$347.06</td></tr>
+<tr><td>5</td><td>5.28</td><td>$89.76</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="">$63.18</td><td>$436.82</td></tr>
+<tr><td>6</td><td>5.35</td><td>$90.99</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="neg">-$27.81</td><td>$527.81</td></tr>
+<tr><td>7</td><td>5.43</td><td>$92.24</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="neg">-$120.05</td><td>$620.05</td></tr>
+<tr><td>8</td><td>5.50</td><td>$93.50</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="neg">-$213.55</td><td>$713.55</td></tr>
+<tr><td>9</td><td>5.58</td><td>$94.78</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="neg">-$308.33</td><td>$808.33</td></tr>
+<tr><td>10</td><td>5.65</td><td>$96.08</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="neg">-$404.41</td><td>$904.41</td></tr>
+<tr><td>11</td><td>5.73</td><td>$97.40</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="neg">-$501.81</td><td>$1,001.81</td></tr>
+<tr><td>12</td><td>5.81</td><td>$98.73</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="neg">-$600.54</td><td>$1,100.54</td></tr>
+<tr><td>13</td><td>5.89</td><td>$100.09</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="neg">-$700.63</td><td>$1,200.63</td></tr>
+<tr><td>14</td><td>5.97</td><td>$101.46</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td class="neg">-$802.09</td><td>$1,302.09</td></tr>
+<tr><td>15</td><td>6.05</td><td>$102.85</td><td>$0.00</td><td>$4.50</td><td>$0.00</td><td>$0.00</td><td class="neg">-$909.44</td><td>$1,404.94</td></tr>
+<tr><td>16</td><td>6.13</td><td>$104.26</td><td>$0.00</td><td>$4.56</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,018.26</td><td>$1,509.20</td></tr>
+<tr><td>17</td><td>6.22</td><td>$105.69</td><td>$0.00</td><td>$4.62</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,128.57</td><td>$1,614.89</td></tr>
+<tr><td>18</td><td>6.30</td><td>$107.14</td><td>$0.00</td><td>$4.69</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,240.40</td><td>$1,722.03</td></tr>
+<tr><td>19</td><td>6.39</td><td>$108.61</td><td>$0.00</td><td>$4.75</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,353.76</td><td>$1,830.64</td></tr>
+<tr><td>20</td><td>6.48</td><td>$110.10</td><td>$0.00</td><td>$4.82</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,468.68</td><td>$1,940.74</td></tr>
+<tr><td>21</td><td>6.57</td><td>$111.61</td><td>$0.00</td><td>$4.88</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,585.17</td><td>$2,052.35</td></tr>
+<tr><td>22</td><td>6.66</td><td>$113.14</td><td>$128.60</td><td>$4.95</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,574.66</td><td>$2,080.49</td></tr>
+<tr><td>23</td><td>6.75</td><td>$114.69</td><td>$130.36</td><td>$5.02</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,564.01</td><td>$2,109.01</td></tr>
+<tr><td>24</td><td>6.84</td><td>$116.26</td><td>$132.15</td><td>$5.09</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,553.21</td><td>$2,137.92</td></tr>
+<tr><td>25</td><td>6.93</td><td>$117.85</td><td>$133.96</td><td>$5.16</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,542.26</td><td>$2,167.23</td></tr>
+<tr><td>26</td><td>7.03</td><td>$119.47</td><td>$135.80</td><td>$5.23</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,531.16</td><td>$2,196.94</td></tr>
+<tr><td>27</td><td>7.12</td><td>$121.11</td><td>$137.66</td><td>$5.30</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,519.91</td><td>$2,227.06</td></tr>
+<tr><td>28</td><td>7.22</td><td>$122.77</td><td>$139.55</td><td>$5.37</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,508.50</td><td>$2,257.59</td></tr>
+<tr><td>29</td><td>7.32</td><td>$124.45</td><td>$141.46</td><td>$5.45</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,496.94</td><td>$2,288.54</td></tr>
+<tr><td>30</td><td>7.42</td><td>$126.15</td><td>$143.40</td><td>$5.52</td><td>$29.99</td><td>$0.00</td><td class="neg">-$1,515.20</td><td>$2,319.91</td></tr>
+<tr><td>31</td><td>7.52</td><td>$127.88</td><td>$145.37</td><td>$5.60</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,503.31</td><td>$2,351.71</td></tr>
+<tr><td>32</td><td>7.63</td><td>$129.64</td><td>$147.36</td><td>$5.67</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,491.26</td><td>$2,383.95</td></tr>
+<tr><td>33</td><td>7.73</td><td>$131.41</td><td>$149.38</td><td>$5.75</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,479.04</td><td>$2,416.63</td></tr>
+<tr><td>34</td><td>7.84</td><td>$133.22</td><td>$151.43</td><td>$5.83</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,466.66</td><td>$2,449.76</td></tr>
+<tr><td>35</td><td>7.94</td><td>$135.04</td><td>$153.50</td><td>$5.91</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,454.11</td><td>$2,483.34</td></tr>
+<tr><td>36</td><td>8.05</td><td>$136.89</td><td>$155.61</td><td>$5.99</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,441.38</td><td>$2,517.38</td></tr>
+<tr><td>37</td><td>8.16</td><td>$138.77</td><td>$157.74</td><td>$6.07</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,428.48</td><td>$2,551.89</td></tr>
+<tr><td>38</td><td>8.27</td><td>$140.67</td><td>$159.90</td><td>$6.15</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,415.40</td><td>$2,586.87</td></tr>
+<tr><td>39</td><td>8.39</td><td>$142.60</td><td>$162.09</td><td>$6.24</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,402.15</td><td>$2,622.33</td></tr>
+<tr><td>40</td><td>8.50</td><td>$144.56</td><td>$164.32</td><td>$6.32</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,388.71</td><td>$2,658.28</td></tr>
+<tr><td>41</td><td>8.62</td><td>$146.54</td><td>$166.57</td><td>$6.41</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,375.09</td><td>$2,694.72</td></tr>
+<tr><td>42</td><td>8.74</td><td>$148.55</td><td>$168.85</td><td>$6.50</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,361.29</td><td>$2,731.66</td></tr>
+<tr><td>43</td><td>8.86</td><td>$150.58</td><td>$171.17</td><td>$6.59</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,347.29</td><td>$2,769.10</td></tr>
+<tr><td>44</td><td>8.98</td><td>$152.65</td><td>$173.51</td><td>$6.68</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,333.11</td><td>$2,807.06</td></tr>
+<tr><td>45</td><td>9.10</td><td>$154.74</td><td>$175.89</td><td>$6.77</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,318.73</td><td>$2,845.54</td></tr>
+<tr><td>46</td><td>9.23</td><td>$156.86</td><td>$178.30</td><td>$6.86</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,304.15</td><td>$2,884.55</td></tr>
+<tr><td>47</td><td>9.35</td><td>$159.01</td><td>$180.75</td><td>$6.96</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,289.37</td><td>$2,924.09</td></tr>
+<tr><td>48</td><td>9.48</td><td>$161.19</td><td>$183.23</td><td>$7.05</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,274.38</td><td>$2,964.17</td></tr>
+<tr><td>49</td><td>9.61</td><td>$163.40</td><td>$185.74</td><td>$7.15</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,259.19</td><td>$3,004.80</td></tr>
+<tr><td>50</td><td>9.74</td><td>$165.64</td><td>$188.28</td><td>$7.25</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,243.80</td><td>$3,045.99</td></tr>
+<tr><td>51</td><td>9.88</td><td>$167.91</td><td>$190.86</td><td>$7.35</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,228.20</td><td>$3,087.75</td></tr>
+<tr><td>52</td><td>10.01</td><td>$170.21</td><td>$193.48</td><td>$7.45</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,212.38</td><td>$3,130.08</td></tr>
+<tr><td>53</td><td>10.15</td><td>$172.55</td><td>$196.13</td><td>$7.55</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,196.35</td><td>$3,172.99</td></tr>
+<tr><td>54</td><td>10.29</td><td>$174.91</td><td>$198.82</td><td>$7.65</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,180.09</td><td>$3,216.49</td></tr>
+<tr><td>55</td><td>10.43</td><td>$177.31</td><td>$201.55</td><td>$7.76</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,163.61</td><td>$3,260.58</td></tr>
+<tr><td>56</td><td>10.57</td><td>$179.74</td><td>$204.31</td><td>$7.86</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,146.90</td><td>$3,305.28</td></tr>
+<tr><td>57</td><td>10.72</td><td>$182.21</td><td>$207.11</td><td>$7.97</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,129.97</td><td>$3,350.60</td></tr>
+<tr><td>58</td><td>10.86</td><td>$184.70</td><td>$209.95</td><td>$8.08</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,112.80</td><td>$3,396.53</td></tr>
+<tr><td>59</td><td>11.01</td><td>$187.23</td><td>$212.83</td><td>$8.19</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,095.39</td><td>$3,443.09</td></tr>
+<tr><td>60</td><td>11.16</td><td>$189.80</td><td>$215.75</td><td>$8.30</td><td>$29.99</td><td>$0.00</td><td class="neg">-$1,107.73</td><td>$3,490.29</td></tr>
+<tr><td>61</td><td>11.32</td><td>$192.40</td><td>$218.70</td><td>$8.42</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,089.85</td><td>$3,538.13</td></tr>
+<tr><td>62</td><td>11.47</td><td>$195.04</td><td>$221.70</td><td>$8.53</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,071.72</td><td>$3,586.63</td></tr>
+<tr><td>63</td><td>11.63</td><td>$197.72</td><td>$224.74</td><td>$8.65</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,053.35</td><td>$3,635.80</td></tr>
+<tr><td>64</td><td>11.79</td><td>$200.43</td><td>$227.82</td><td>$8.77</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,034.73</td><td>$3,685.65</td></tr>
+<tr><td>65</td><td>11.95</td><td>$203.17</td><td>$230.95</td><td>$8.89</td><td>$0.00</td><td>$0.00</td><td class="neg">-$1,015.84</td><td>$3,736.17</td></tr>
+<tr><td>66</td><td>12.12</td><td>$205.96</td><td>$234.11</td><td>$9.01</td><td>$0.00</td><td>$0.00</td><td class="neg">-$996.70</td><td>$3,787.39</td></tr>
+<tr><td>67</td><td>12.28</td><td>$208.78</td><td>$237.32</td><td>$9.13</td><td>$0.00</td><td>$0.00</td><td class="neg">-$977.29</td><td>$3,839.31</td></tr>
+<tr><td>68</td><td>12.45</td><td>$211.64</td><td>$240.57</td><td>$9.26</td><td>$0.00</td><td>$0.00</td><td class="neg">-$957.62</td><td>$3,891.94</td></tr>
+<tr><td>69</td><td>12.62</td><td>$214.55</td><td>$243.87</td><td>$9.39</td><td>$0.00</td><td>$0.00</td><td class="neg">-$937.69</td><td>$3,945.30</td></tr>
+<tr><td>70</td><td>12.79</td><td>$217.49</td><td>$247.22</td><td>$9.52</td><td>$0.00</td><td>$0.00</td><td class="neg">-$917.48</td><td>$3,999.39</td></tr>
+<tr><td>71</td><td>12.97</td><td>$220.47</td><td>$250.61</td><td>$9.65</td><td>$0.00</td><td>$0.00</td><td class="neg">-$896.99</td><td>$4,054.22</td></tr>
+<tr><td>72</td><td>13.15</td><td>$223.49</td><td>$254.04</td><td>$9.78</td><td>$0.00</td><td>$0.00</td><td class="neg">-$876.22</td><td>$4,109.80</td></tr>
+<tr><td>73</td><td>13.33</td><td>$226.55</td><td>$257.52</td><td>$9.91</td><td>$0.00</td><td>$0.00</td><td class="neg">-$855.16</td><td>$4,166.14</td></tr>
+<tr><td>74</td><td>13.51</td><td>$229.66</td><td>$261.05</td><td>$10.05</td><td>$0.00</td><td>$0.00</td><td class="neg">-$833.82</td><td>$4,223.25</td></tr>
+<tr><td>75</td><td>13.69</td><td>$232.81</td><td>$264.63</td><td>$10.19</td><td>$0.00</td><td>$0.00</td><td class="neg">-$812.19</td><td>$4,281.15</td></tr>
+<tr><td>76</td><td>13.88</td><td>$236.00</td><td>$268.26</td><td>$10.33</td><td>$0.00</td><td>$0.00</td><td class="neg">-$790.26</td><td>$4,339.84</td></tr>
+<tr><td>77</td><td>14.07</td><td>$239.24</td><td>$271.94</td><td>$10.47</td><td>$0.00</td><td>$0.00</td><td class="neg">-$768.03</td><td>$4,399.34</td></tr>
+<tr><td>78</td><td>14.27</td><td>$242.51</td><td>$275.67</td><td>$10.61</td><td>$0.00</td><td>$0.00</td><td class="neg">-$745.48</td><td>$4,459.64</td></tr>
+<tr><td>79</td><td>14.46</td><td>$245.84</td><td>$279.44</td><td>$10.76</td><td>$0.00</td><td>$0.00</td><td class="neg">-$722.64</td><td>$4,520.78</td></tr>
+<tr><td>80</td><td>14.66</td><td>$249.21</td><td>$283.28</td><td>$10.90</td><td>$0.00</td><td>$0.00</td><td class="neg">-$699.47</td><td>$4,582.76</td></tr>
+<tr><td>81</td><td>14.86</td><td>$252.63</td><td>$287.16</td><td>$11.05</td><td>$0.00</td><td>$0.00</td><td class="neg">-$675.99</td><td>$4,645.59</td></tr>
+<tr><td>82</td><td>15.06</td><td>$256.09</td><td>$291.10</td><td>$11.20</td><td>$0.00</td><td>$0.00</td><td class="neg">-$652.18</td><td>$4,709.28</td></tr>
+<tr><td>83</td><td>15.27</td><td>$259.60</td><td>$295.09</td><td>$11.36</td><td>$0.00</td><td>$0.00</td><td class="neg">-$628.05</td><td>$4,773.84</td></tr>
+<tr><td>84</td><td>15.48</td><td>$263.16</td><td>$299.13</td><td>$11.51</td><td>$0.00</td><td>$0.00</td><td class="neg">-$603.59</td><td>$4,839.28</td></tr>
+<tr><td>85</td><td>15.69</td><td>$266.77</td><td>$303.23</td><td>$11.67</td><td>$0.00</td><td>$0.00</td><td class="neg">-$578.80</td><td>$4,905.62</td></tr>
+<tr><td>86</td><td>15.91</td><td>$270.42</td><td>$307.39</td><td>$11.83</td><td>$0.00</td><td>$0.00</td><td class="neg">-$553.66</td><td>$4,972.87</td></tr>
+<tr><td>87</td><td>16.13</td><td>$274.13</td><td>$311.60</td><td>$11.99</td><td>$0.00</td><td>$0.00</td><td class="neg">-$528.18</td><td>$5,041.04</td></tr>
+<tr><td>88</td><td>16.35</td><td>$277.89</td><td>$315.87</td><td>$12.16</td><td>$0.00</td><td>$0.00</td><td class="neg">-$502.36</td><td>$5,110.15</td></tr>
+<tr><td>89</td><td>16.57</td><td>$281.70</td><td>$320.20</td><td>$12.33</td><td>$0.00</td><td>$0.00</td><td class="neg">-$476.19</td><td>$5,180.21</td></tr>
+<tr><td>90</td><td>16.80</td><td>$285.56</td><td>$324.59</td><td>$12.49</td><td>$29.99</td><td>$0.00</td><td class="neg">-$479.64</td><td>$5,251.22</td></tr></table></div>
+<footer>Planning estimate only — not financial advice. Generated locally;
+no data left your computer.</footer>
+</main></body></html>

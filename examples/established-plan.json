@@ -1,0 +1,23 @@
+{
+  "credit_limit": 0.0,
+  "fee_fixed": 0.3,
+  "fixed_daily_cost": 0.0,
+  "fixed_monthly_cost": 29.99,
+  "safety_reserve": 100.0,
+  "sale_price": 29.99,
+  "shipping_charged": 0.0,
+  "starting_cash": 500.0,
+  "supplier_cost": 17.0,
+  "credit_apr_pct": 0,
+  "fee_pct": 13.25,
+  "growth_pct": 10,
+  "growth_period": "weekly",
+  "name": "Demo \u2014 established seller, 2-day payout",
+  "orders_per_day": 5,
+  "payout_delay_days": 2,
+  "promoted_pct": 0,
+  "refund_delay_days": 14,
+  "refund_loss_pct": 100,
+  "refund_rate_pct": 3,
+  "supplier_delay_days": 0
+}

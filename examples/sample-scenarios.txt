@@ -1,0 +1,10 @@
+Scenarios for the demo plan over 90 days
+
+Scenario           Lowest      On      Capital needed  Profit      Ending    
+-----------------  ----------  ------  --------------  ----------  ----------
+Conservative       -$1,224.27  day 21  $1,724.27       $2,739.38   -$376.58  
+Base               -$1,585.17  day 21  $2,085.17       $6,771.16   -$479.64  
+Aggressive         -$2,699.70  day 30  $3,199.70       $16,132.43  -$2,633.15
+Payout in 2 days   $328.83     day 2   $171.17         $6,771.16   $6,606.89 
+Payout in 7 days   -$120.05    day 7   $620.05         $6,771.16   $4,560.85 
+Payout in 21 days  -$1,585.17  day 21  $2,085.17       $6,771.16   -$479.64  
